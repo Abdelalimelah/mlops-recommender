@@ -1,0 +1,33 @@
+
+# Data (managed by DVC)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# DVC metadata
+!*.dvc
+!data/**/.dvc
+!data/**/.gitignore
+.dvc/tmp/
+
+# Models
+models/*.pkl
+models/*.onnx
+
+# Virtual environments
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow local tracking
+mlruns/
+mlartifacts/
+mlflow.db
+
+# macOS
+.DS_Store
